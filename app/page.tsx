@@ -59,7 +59,7 @@ export default function Home() {
           {[
             { name: 'OSHWA Definition', url: 'https://oshwa.org/resources/open-source-hardware-definition/', desc: 'The community-written definition of what open source hardware means.' },
             { name: 'CERN-OHL v2',      url: 'https://cern-ohl.web.cern.ch/',  desc: 'The most widely adopted open hardware licence family, developed by CERN.' },
-            { name: 'Open Know-How',    url: 'https://github.com/OPEN-NEXT/OKH-LOSH', desc: 'Machine-readable manifest format for discovering and indexing OSH projects.' },
+            { name: 'Open Know-How',    url: 'https://github.com/iop-alliance/OpenKnowHow', desc: 'Machine-readable manifest format for discovering and indexing OSH projects.' },
           ].map(s => (
             <a
               key={s.name}
